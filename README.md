@@ -84,6 +84,7 @@ Each entry is documented with inline comments.
 - Historical research: Herbert K. Lau (劉敬恒), Rotary China Historian
 - Interactive application: built with vanilla HTML/CSS/JS, no framework dependencies
 - Typography: Playfair Display (Google Fonts), Source Sans 3 (Google Fonts)
+- Code: Claude Sonnet 4.6.
 
 ---
 
